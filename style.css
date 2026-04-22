@@ -98,6 +98,12 @@ nav a:hover {
     border-bottom-color: var(--accent-color);
 }
 
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5rem 2rem 4rem;
+}
+
 .btn {
     display: inline-block;
     padding: 0.75rem 1.5rem;
@@ -351,7 +357,7 @@ footer p {
     }
 
     main {
-        padding: 5rem 1rem 2rem;
+        padding: 8rem 1rem 2rem;
     }
 
     section {
